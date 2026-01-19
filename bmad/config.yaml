@@ -1,0 +1,20 @@
+# BMAD Method v6 - Project Configuration
+# Generated: 2026-01-19
+
+project_name: "c5_TimeGPT"
+project_type: "other"  # Data science/ML experiment
+project_level: 1  # Small (1-10 stories)
+
+# Output folder (relative to project root)
+output_folder: "docs"
+
+# Module-specific settings
+bmm:
+  workflow_status_file: "docs/bmm-workflow-status.yaml"
+  sprint_status_file: "docs/sprint-status.yaml"
+
+# Path configuration
+paths:
+  docs: "docs"
+  stories: "docs/stories"
+  tests: "tests"

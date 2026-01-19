@@ -1,0 +1,30 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.env
+
+# BMAD Framework (installed separately)
+_bmad/
+
+# Claude Code auto-generated
+.agent/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# API Keys - NEVER COMMIT
+.env
+*.env
+credentials.json
